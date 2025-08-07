@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Recipe-Finder/static/css/main.1c6cc986.css",
+    "main.js": "/Recipe-Finder/static/js/main.e85db0b1.js",
+    "static/js/453.f1322961.chunk.js": "/Recipe-Finder/static/js/453.f1322961.chunk.js",
+    "index.html": "/Recipe-Finder/index.html",
+    "main.1c6cc986.css.map": "/Recipe-Finder/static/css/main.1c6cc986.css.map",
+    "main.e85db0b1.js.map": "/Recipe-Finder/static/js/main.e85db0b1.js.map",
+    "453.f1322961.chunk.js.map": "/Recipe-Finder/static/js/453.f1322961.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1c6cc986.css",
+    "static/js/main.e85db0b1.js"
+  ]
+}
